@@ -1,0 +1,300 @@
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Montserrat', sans-serif; color: #003f4e; }
+
+header { background: #0a8f9c; padding: 20px; font-family: 'Montserrat', sans-serif;}
+span { font-family: 'Montserrat', sans-serif; font-weight: bold; color: white;}
+.titulo-grande { font-size: 50px; }
+.navbar {   display: flex; 
+            justify-content: center; 
+            align-items:center;
+            height: 80px;
+            gap: 50px; 
+            }
+
+.menu { list-style: none; display: flex; gap: 20px; padding-left: 80px;}
+.menu a { color: white; text-decoration: none; font-weight: bold; }
+
+.hero { position: relative; height: 450px; display: flex; justify-content: center; background: #0ba2af;}
+.hero-bg {  
+            width: auto; 
+            height: 100%;
+            background: #aaa;
+            justify-content: center;
+        }
+.hero-text { position: absolute; bottom: 40px; left: 40px; font-size: 50px; color: white; }
+
+.bienvenida {   display: flex;
+                padding: 60px;
+                width: 100%; 
+                gap: 40px;
+                justify-content: center; 
+                background: #0a8f9c; 
+                height: auto;
+                background-image: url("/img/fondo1.png");
+                background-size: cover;
+                background-repeat: no-repeat;
+                background-position: center;
+                
+            }
+.bienvenida-img { width: 400px; height: 100%; background: #ccc; width: 30%; }
+.bienvenida-text { max-width: 500px; width: 70%;}
+.btn { display: inline-block; margin-top: 15px; padding: 20px 50px; background: #0ba2af; color: white; text-decoration: none; }
+
+.seccion-foto { position: relative;
+                height: 700px;
+                display: flex;
+                justify-content: center;
+                background: #003f4e;
+            }
+.foto-bg {  width: 85%;
+            height: 100%; 
+            background: #aaa;
+
+        }
+.texto-sobre-foto { position: absolute; 
+                    bottom: 20%;
+                    left: 20%; 
+                    max-width: 500px; 
+                    color: white; }
+
+.tarjetas { 
+    padding: 80px 40px; 
+    background: #d5fff8;
+    background-image: url("/img/fondo1.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.tarjetas-grid { 
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 40px; 
+}
+
+.tarjeta { 
+    background: #fff; 
+    padding: 0; /* Quitamos el padding porque la imagen lo ocupará todo */
+    border-radius: 15px; 
+    text-align: center; 
+    height: 350px; /* Puedes ajustar esta altura */
+    overflow: hidden; /* Importante para que no se salga nada */
+    position: relative; /* Para el posicionamiento absoluto del contenido */
+}
+
+.tarjeta-imagen-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.tarjeta-imagen { 
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Para que la imagen cubra todo sin distorsionarse */
+    margin-bottom: 0; /* Ya no necesitamos margen */
+    border-radius: 15px;
+}
+
+.tarjeta-contenido {
+    position: absolute;
+    bottom: 0; /* Coloca el contenido en la parte inferior */
+    left: 0;
+    right: 0;
+    /*background: rgba(0, 0, 0, 0.6); /* Fondo semitransparente para mejor legibilidad */
+    color: white;
+    padding: 20px;
+    border-radius: 0 0 15px 15px; /* Solo redondeamos las esquinas inferiores */
+}
+
+.tarjeta-boton {
+    background: #0db3c2;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.tarjeta-boton-align {
+    display: flex;
+    justify-content: right; /* Centra el botón horizontalmente */
+    margin-top: 10px; /* Espacio superior */
+}
+.tarjeta h3 {
+    margin: 0 0 10px 0;
+    color: white;
+}
+
+.canion { 
+    display: flex;
+    padding: 60px;
+    gap: 60px; 
+    align-items: center; /* Para alinear verticalmente los elementos */
+    background-color: #a9f8ff;
+}
+.canion-h2 {
+    font-size: 64px;
+}
+.canion-text { 
+    flex-basis: 60%;
+    max-width: none; 
+}
+
+.canion-img { 
+    flex-basis: 40%; /* Ocupa el 40% */
+    width: auto; /* Quitamos el width fijo */
+    height: fit-content; 
+    background: #bbb; 
+}
+
+.canion-img-base { 
+    width: 100%;
+    height: auto; 
+    display: block;
+}
+
+.footer {
+    background: #1a3c34; /* Color de fondo oscuro, puedes cambiarlo */
+    color: white;
+    padding: 40px 60px;
+    font-family: 'Montserrat', sans-serif;
+    background-image: url("../img/footer.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    
+}
+
+/* Logo izquierda */
+.footer-logo {
+    flex: 1;
+}
+
+.logo-img {
+    max-width: 150px;
+    height: auto;
+}
+
+/* Botón central */
+.footer-center {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.donate-btn {
+    background: #016179; /* Color rojo para donación */
+    color: white;
+    padding: 15px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.donate-btn:hover {
+    background: #003f4e;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.heart {
+    font-size: 1.5rem;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+/* Información derecha */
+.footer-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.social-icons {
+    display: flex;
+    /*gap: 5px;*/
+    margin-bottom: 10px;
+}
+
+.social-icon {
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    /*background: white;
+    border-radius: 50%;*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.social-icon img {
+    width: 30px;
+    height: 30px;
+    filter: brightness(0) saturate(100%) invert(88%) sepia(10%) saturate(1200%) hue-rotate(170deg) brightness(105%) contrast(95%);
+}
+
+.contact-info {
+    text-align: right;
+    margin-bottom: 15px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.contact-icon {
+    font-size: 1.1rem;
+}
+
+.contact-text {
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: #b8edfa;
+}
+
+.separator {
+    width: 100%;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.2);
+    margin: 10px 0;
+}
+
+.copyright {
+    font-size: 0.8rem;
+    font-weight: 300;
+    opacity: 0.8;
+    text-align: right;
+}
+.logo { height: 70px;}

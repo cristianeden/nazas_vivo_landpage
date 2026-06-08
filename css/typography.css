@@ -1,0 +1,199 @@
+/* ============================================================
+   typography.css — Nazas Vivo
+   Jerarquía tipográfica: Playfair Display + Montserrat
+   ============================================================ */
+
+/* ---- TÍTULOS DE SECCIÓN (h2) — Playfair Display serif ---- */
+
+/* Bienvenida */
+.bienvenida-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 1.25;
+    color: white;
+    letter-spacing: -0.3px;
+    margin-bottom: 18px;
+}
+
+/* Gran foto overlay */
+.titulo-grande {
+    font-family: 'Playfair Display', serif !important;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 44px !important;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+}
+
+/* Sección tarjetas */
+.tarjetas > h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 40px;
+    color: #003f4e;
+    line-height: 1.2;
+    letter-spacing: -0.2px;
+}
+
+/* Cañón */
+.canion-h2 {
+    font-family: 'Playfair Display', serif !important;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.5px;
+}
+
+/* Nosotros: historia + timeline */
+.nos-historia-text h2,
+.nos-timeline h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    letter-spacing: -0.2px;
+}
+
+/* Nosotros: hero title ya es italic en el CSS — añadimos Playfair */
+.nos-hero-title {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+}
+
+/* Donación: hero title + card title */
+.don-hero-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-style: italic;
+    line-height: 1.2;
+}
+.don-card-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* ---- PÁRRAFOS BODY — Montserrat Light ---- */
+
+.bienvenida-text p,
+.texto-sobre-foto p,
+.nos-historia-text p,
+.nos-hero-card p,
+.canion-text p,
+.don-card-desc,
+.tarjeta-contenido p {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 1.9;
+    letter-spacing: 0.25px;
+}
+
+/* Párrafos del cañón tienen font-size inline — solo ajustamos peso y leading */
+.canion-text p[style] {
+    font-weight: 400 !important;
+    line-height: 1.7 !important;
+    letter-spacing: 0.2px;
+}
+
+/* ---- TARJETAS h3 — Montserrat ExtraBold espaciado ---- */
+.tarjeta h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.tarjeta-contenido p {
+    font-size: 13px;
+    font-weight: 300;
+    line-height: 1.65;
+}
+
+/* ---- STATS — Montserrat Black ---- */
+.stat-number {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+}
+.stat-label {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+/* ---- TIMELINE ---- */
+.timeline-year {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    font-size: 14px;
+}
+.timeline-text {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    line-height: 1.6;
+}
+
+/* ---- NAVEGACIÓN — Montserrat SemiBold con tracking ---- */
+.menu a {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 1.8px;
+}
+
+/* ---- BOTONES — Montserrat Bold con tracking ---- */
+.btn {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+.tarjeta-boton {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+.donate-btn {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+.don-submit {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+.don-field,
+.don-field::placeholder {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+}
+.don-amount-label {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+.don-amt-btn {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* ---- FOOTER ---- */
+.contact-text {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+}
+.copyright {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+}

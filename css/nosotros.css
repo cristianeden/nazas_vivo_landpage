@@ -1,0 +1,264 @@
+/* ===== NOSOTROS PAGE ===== */
+
+.menu a.active { color: #c8ed3c; border-bottom: 2px solid #c8ed3c; padding-bottom: 2px; }
+
+/* ---- HERO ---- */
+.nos-hero {
+    position: relative;
+    min-height: 600px;
+    background-color: #0ba2af;
+    background-image: url("../img/fondo1.png");
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 40px 200px;
+}
+
+.nos-hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    text-align: center;
+}
+
+.nos-hero-title {
+    font-size: 62px;
+    font-weight: 900;
+    color: white;
+    line-height: 1.1;
+    text-shadow: 2px 4px 12px rgba(0,0,0,0.35);
+    font-style: italic;
+}
+
+.nos-hero-card {
+    background: rgba(0, 40, 55, 0.82);
+    color: white;
+    padding: 28px 44px;
+    max-width: 640px;
+    border-left: 5px solid #c8ed3c;
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: left;
+    border-radius: 4px;
+}
+
+.nos-hero-card p strong { color: #a9f8ff; }
+
+/* Cactus SVG strip at bottom of hero */
+.nos-cactus-deco {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.cactus-left  { width: 400px; height: 210px; flex-shrink: 0; }
+.cactus-right { width: 400px; height: 210px; flex-shrink: 0; }
+
+/* ---- STATS ---- */
+.nos-stats {
+    background: white;
+    padding: 70px 60px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 90px;
+    text-align: center;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+.stat-icon-circle {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background: #c8ed3c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.12);
+}
+
+.stat-number {
+    font-size: 56px;
+    font-weight: 900;
+    color: #003f4e;
+    display: block;
+    line-height: 1;
+}
+
+.stat-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #0a8f9c;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    display: block;
+}
+
+/* ---- TIMELINE ---- */
+.nos-timeline {
+    background-color: #0ba2af;
+    background-image: url("../img/fondo1.png");
+    background-size: cover;
+    background-position: center;
+    padding: 80px 40px 100px;
+    text-align: center;
+}
+
+.nos-timeline h2 {
+    font-size: 42px;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 60px;
+}
+
+.timeline-track {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Connecting line — sits at center of the dot */
+.timeline-track::before {
+    content: '';
+    position: absolute;
+    top: 62px;
+    left: 9%;
+    right: 9%;
+    height: 4px;
+    background: rgba(255,255,255,0.65);
+    z-index: 0;
+}
+
+.timeline-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    position: relative;
+    z-index: 1;
+    gap: 10px;
+}
+
+.timeline-year {
+    font-size: 15px;
+    font-weight: 800;
+    color: white;
+    letter-spacing: 1px;
+}
+
+.timeline-dot {
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 38px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    border: 4px solid rgba(255,255,255,0.9);
+}
+
+.timeline-text {
+    font-size: 13px;
+    color: white;
+    max-width: 130px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+/* ---- HISTORIA ---- */
+.nos-historia {
+    display: flex;
+    min-height: 560px;
+    background: white;
+}
+
+.nos-historia-text {
+    flex: 1;
+    padding: 80px 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.nos-historia-text h2 {
+    font-size: 42px;
+    font-weight: 900;
+    color: #003f4e;
+    margin-bottom: 30px;
+    line-height: 1.2;
+}
+
+.nos-historia-text p {
+    color: #003f4e;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.nos-historia-img {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    min-height: 400px;
+}
+
+.nos-historia-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.nos-historia-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 63, 78, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nos-historia-overlay span {
+    font-size: 100px;
+    font-weight: 900;
+    color: rgba(255,255,255,0.8);
+    letter-spacing: 12px;
+    text-shadow: 4px 4px 20px rgba(0,0,0,0.5);
+    font-style: italic;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* ---- GRAN FOTO (override for nosotros page) ---- */
+.nosotros-page .foto-bg {
+    object-fit: cover;
+    width: 100%;
+}
+
+.nosotros-page .seccion-foto {
+    height: 650px;
+}
